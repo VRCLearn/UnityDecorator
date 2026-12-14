@@ -1,0 +1,6 @@
+{
+    "name": "VRCLearn.UnityDecorator.Editor",
+    "rootNamespace": "VRCLearn.UnityDecorator.Editor",
+    "includePlatforms": ["Editor"],
+    "references": []
+}

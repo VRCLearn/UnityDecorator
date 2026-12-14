@@ -1,0 +1,20 @@
+{
+    "name": "com.vrclearn.unitydecorator",
+    "displayName": "UnityDecorator",
+    "version": "0.1.0",
+    "unity": "2022.3",
+    "description": "Independent, general-purpose editor utilities for the UnityDecorator series.",
+    "keywords": [
+        "editor",
+        "utilities",
+        "unitydecorator"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "author": {
+        "name": "VRCLearn",
+        "url": "https://github.com/VRCLearn",
+        "email": "vpm@vrclearn.com"
+    },
+    "dependencies": {},
+    "vpmDependencies": {}
+}
