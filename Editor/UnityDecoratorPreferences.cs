@@ -1,38 +1,49 @@
 // Copyright (c) 2026 VRCLearn. SPDX-License-Identifier: MIT OR Apache-2.0
 using UnityEditor;
-using UnityEngine;
+using static VRCLearn.UnityDecorator.Editor.SettingsLocalization;
 
 namespace VRCLearn.UnityDecorator.Editor
 {
     internal static class UnityDecoratorPreferences
     {
-        private const string Path = "UnityDecorator/Utilities";
+        private const string Root = "Tools/UnityDecorator/";
+        private const int Order = 45;
 
-        [MenuItem("Tools/UnityDecorator/Utilities/Settings", false, 90)]
-        private static void Open() => SettingsService.OpenUserPreferences(Path);
+        [MenuItem(Root + "Settings", false, Order)]
+        private static void Open() => SettingsService.OpenUserPreferences("UnityDecorator");
 
-        [SettingsProvider]
-        private static SettingsProvider Provider() => new SettingsProvider(Path, SettingsScope.User)
+        private const string Locale = Root + "Language/";
+        [MenuItem(Locale + "Auto", false, Order + 1)]
+        private static void Auto() => Language = SettingsLanguage.Auto;
+        [MenuItem(Locale + "English", false, Order + 2)]
+        private static void English() => Language = SettingsLanguage.English;
+        [MenuItem(Locale + "日本語", false, Order + 3)]
+        private static void Japanese() => Language = SettingsLanguage.Japanese;
+        [MenuItem(Locale + "한국어", false, Order + 4)]
+        private static void Korean() => Language = SettingsLanguage.Korean;
+        [MenuItem(Locale + "繁體中文", false, Order + 5)]
+        private static void Traditional() => Language = SettingsLanguage.TraditionalChinese;
+        [MenuItem(Locale + "简体中文", false, Order + 6)]
+        private static void Simplified() => Language = SettingsLanguage.SimplifiedChinese;
+
+        [MenuItem(Locale + "Auto", true)]
+        [MenuItem(Locale + "English", true)]
+        [MenuItem(Locale + "日本語", true)]
+        [MenuItem(Locale + "한국어", true)]
+        [MenuItem(Locale + "繁體中文", true)]
+        [MenuItem(Locale + "简体中文", true)]
+        private static bool CheckLanguage()
         {
-            keywords = new[] { "UnityDecorator", "Utilities" },
-            guiHandler = _ => Draw()
-        };
-
-        private static void Draw()
-        {
-            UnityDecoratorHome.PackageHeader("UnityDecorator Utilities", Color.gray, null, "https://github.com/VRCLearn");
-            using (new EditorGUILayout.HorizontalScope())
-            {
-                GUILayout.Space(10);
-                GUILayout.Label(SettingsLocalization.Text("This version contains no additional utility commands."), EditorStyles.wordWrappedMiniLabel);
-                GUILayout.Space(10);
-            }
-            GUILayout.Space(6);
-            if (GUI.Button(UnityDecoratorHome.Row(21), SettingsLocalization.Text("UnityDecorator Home"), EditorStyles.miniButton))
-            {
-                SettingsService.OpenUserPreferences("UnityDecorator");
-                GUIUtility.ExitGUI();
-            }
+            for (int i = 0; i < LanguageNames.Length; ++i)
+                Menu.SetChecked(Locale + LanguageNames[i], i == (int)Language);
+            return true;
         }
+
+        // Shared language belongs to the whole series. There are no package-only preferences yet.
+        [MenuItem(Root + "Restore Default Settings…", false, Order + 8)]
+        private static void RestoreDefaults() { }
+
+        [MenuItem(Root + "Restore Default Settings…", true)]
+        private static bool CanRestoreDefaults() => false;
     }
 }

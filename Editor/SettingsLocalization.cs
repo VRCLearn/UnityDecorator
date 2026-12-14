@@ -28,7 +28,6 @@ namespace VRCLearn.UnityDecorator.Editor
         {
             { "Language", new[] { "言語", "언어", "語言", "语言" } },
             { "Restore Defaults", new[] { "既定に戻す", "기본값 복원", "恢復預設", "恢复默认" } },
-            { "Reset shared language to Auto", new[] { "共通の言語設定を自動に戻しますか？", "공유 언어를 자동으로 되돌리시겠습니까?", "將共用語言恢復為自動偵測？", "将共享语言恢复为自动检测？" } },
             { "No settings to reset", new[] { "リセットできる設定はありません", "초기화할 설정이 없습니다", "沒有可重設的設定", "暂无可重置的设置" } },
             { "Restore Default Settings", new[] { "既定の設定に戻す", "기본 설정 복원", "恢復預設設定", "恢复默认设置" } },
             { "Restore", new[] { "元に戻す", "복원", "恢復", "恢复" } },
@@ -44,8 +43,6 @@ namespace VRCLearn.UnityDecorator.Editor
             { "Local is newer", new[] { "ローカル版が新しい", "로컬 버전이 최신", "本機版本較新", "本地版本较新" } },
             { "Up to date", new[] { "最新版です", "최신 버전", "已是最新版", "已是最新版" } },
             { "Installed Tools", new[] { "インストール済みツール", "설치된 도구", "已安裝的工具", "已安装的工具" } },
-            { "This version contains no additional utility commands.", new[] { "このバージョンには追加のツールはありません。", "이 버전에는 추가 도구 명령이 없습니다.", "此版本尚未提供其他工具指令。", "此版本暂未提供额外的工具命令。" } },
-            { "UnityDecorator Home", new[] { "UnityDecorator ホーム", "UnityDecorator 홈", "UnityDecorator 首頁", "UnityDecorator 首页" } },
         };
 
         private static SettingsLanguage language = SettingsLanguage.Auto;

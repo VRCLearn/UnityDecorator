@@ -17,8 +17,11 @@ namespace VRCLearn.UnityDecorator.Tests
             if (fetch == null) throw new MissingMethodException("Cannot enumerate Unity settings providers.");
             var pages = (SettingsProvider[])fetch.Invoke(null, new object[] { SettingsScope.User });
             pages.Single(p => p.settingsPath == "UnityDecorator");
-            var page = pages.Single(p => p.settingsPath == "UnityDecorator/Utilities");
-            if (page.guiHandler == null) throw new InvalidOperationException("Missing settings UI.");
+            if (pages.Any(p => p.settingsPath == "UnityDecorator/UnityDecorator"))
+                throw new InvalidOperationException("Duplicate series settings page.");
+            var menu = Type.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorPreferences, VRCLearn.UnityDecorator.Editor", true);
+            if ((bool)menu.GetMethod("CanRestoreDefaults", flags).Invoke(null, null))
+                throw new InvalidOperationException("Shared language must be excluded from package reset.");
             var home = Type.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorHome, VRCLearn.UnityDecorator.Editor", true);
             var guid = (string)home.GetField("MarkGuid", flags).GetRawConstantValue();
             if (AssetDatabase.LoadAssetAtPath<Texture2D>(AssetDatabase.GUIDToAssetPath(guid)) == null)

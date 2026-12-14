@@ -6,7 +6,7 @@ Independent, general-purpose editor utilities for the UnityDecorator series. Req
 
 In Unity Package Manager choose **Add package from disk** and select this repository’s `package.json`.
 
-Open **Tools → UnityDecorator → Utilities → Settings** or select **UnityDecorator → Utilities** in Preferences. Select **UnityDecorator** to change the shared language and navigate between installed tools.
+Open **Tools → UnityDecorator → Settings** or select **UnityDecorator** in Preferences. Use **Language** to change the language across the series. **Restore Default Settings** is disabled until this package has preferences of its own. It does not reset shared language or other packages.
 
 This package hosts utilities outside the four window-specific tools. The shared home also works without this package. No utility commands are installed in this version.
 
