@@ -20,23 +20,18 @@ namespace VRCLearn.UnityDecorator.Editor
 
         private static void Draw()
         {
-            using (new EditorGUILayout.VerticalScope(EditorStyles.inspectorFullWidthMargins))
+            UnityDecoratorHome.PackageHeader("UnityDecorator Utilities", Color.gray, null, "https://github.com/VRCLearn");
+            using (new EditorGUILayout.HorizontalScope())
             {
-                Rect title = EditorGUILayout.GetControlRect(false, 42);
-                EditorGUI.DrawRect(new Rect(title.x, title.y + 12, 4, 18), Color.gray);
-                title.xMin += 11;
-                GUI.Label(title, "UnityDecorator Utilities", new GUIStyle(EditorStyles.boldLabel)
-                {
-                    fontSize = 15,
-                    alignment = TextAnchor.MiddleLeft
-                });
-                EditorGUILayout.HelpBox(SettingsLocalization.Text("This version contains no additional utility commands."), MessageType.Info);
-                GUILayout.Space(6);
-                if (GUILayout.Button(SettingsLocalization.Text("UnityDecorator Home"), EditorStyles.miniButton))
-                {
-                    SettingsService.OpenUserPreferences("UnityDecorator");
-                    GUIUtility.ExitGUI();
-                }
+                GUILayout.Space(10);
+                GUILayout.Label(SettingsLocalization.Text("This version contains no additional utility commands."), EditorStyles.wordWrappedMiniLabel);
+                GUILayout.Space(10);
+            }
+            GUILayout.Space(6);
+            if (GUI.Button(UnityDecoratorHome.Row(21), SettingsLocalization.Text("UnityDecorator Home"), EditorStyles.miniButton))
+            {
+                SettingsService.OpenUserPreferences("UnityDecorator");
+                GUIUtility.ExitGUI();
             }
         }
     }
