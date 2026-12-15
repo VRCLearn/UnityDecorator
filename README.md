@@ -1,14 +1,28 @@
 # UnityDecorator
 
-Independent, general-purpose editor utilities for the UnityDecorator series. Requires Unity 2022.3 or newer. This initial package provides the settings entry, shared home and language selection. It has no runtime components or dependencies on other Decorator packages.
+UnityDecorator 0.1.0 is an editor-only bundle for Unity 2022.3 or newer. It provides the shared settings page and adds no separate editor tools.
 
-## Install locally
+## Install with VPM
 
-In Unity Package Manager choose **Add package from disk** and select this repository’s `package.json`.
+Once published, add the UnityDecorator repository to VCC or ALCOMD3 using `https://vrclearn.github.io/UnityDecorator/index.json`. VPM installs the four tools and VRCIcons as direct dependencies of **UnityDecorator**. Each tool also declares VRCIcons directly, so installing any one tool through VPM includes the icon pack.
+
+| Package | Minimum version |
+| --- | --- |
+| AnimationDecorator | 1.0.0 |
+| HierarchyDecorator | 2.0.0 |
+| InspectorDecorator | 1.0.0 |
+| ProjectDecorator | 1.0.0 |
+| VRCIcons | 1.0.0 |
+
+You can also install individual tools from the same repository. Each works independently of UnityDecorator.
+
+## Install locally with Unity Package Manager
+
+Use **Add package from disk** for each tool you want and select its `package.json`. Adding UnityDecorator alone installs only the shared settings page. Unity Package Manager does not resolve VPM dependencies.
+
+## Preferences
 
 Open **Tools → UnityDecorator → Settings** or select **UnityDecorator** in Preferences. Use **Language** to change the language across the series. **Restore Default Settings** is disabled until this package has preferences of its own. It does not reset shared language or other packages.
-
-This package hosts utilities outside the four window-specific tools. The shared home also works without this package. No utility commands are installed in this version.
 
 ## License
 

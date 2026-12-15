@@ -3,11 +3,11 @@
     "displayName": "UnityDecorator",
     "version": "0.1.0",
     "unity": "2022.3",
-    "description": "Independent, general-purpose editor utilities for the UnityDecorator series.",
+    "description": "Install AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator and VRCIcons together with VPM.",
     "keywords": [
         "editor",
-        "utilities",
-        "unitydecorator"
+        "unitydecorator",
+        "bundle"
     ],
     "license": "MIT OR Apache-2.0",
     "author": {
@@ -16,5 +16,12 @@
         "email": "vpm@vrclearn.com"
     },
     "dependencies": {},
-    "vpmDependencies": {}
+    "vpmDependencies": {
+        "com.vrclearn.animationdecorator": ">=1.0.0",
+        "com.vrclearn.hierarchydecorator": ">=2.0.0",
+        "com.vrclearn.inspectordecorator": ">=1.0.0",
+        "com.vrclearn.projectdecorator": ">=1.0.0",
+        "com.vrclearn.vrcicons": ">=1.0.0"
+    },
+    "url": "https://github.com/VRCLearn/UnityDecorator/releases/download/0.1.0/com.vrclearn.unitydecorator-0.1.0.zip"
 }
