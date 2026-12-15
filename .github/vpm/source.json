@@ -28,5 +28,22 @@
         "VRCLearn/InspectorDecorator",
         "VRCLearn/ProjectDecorator",
         "VRCLearn/VRCIcons"
-    ]
+    ],
+    "localizations": {
+        "zh-CN": {
+            "description": "通过 VPM 一次安装 AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator 和 VRCIcons。"
+        },
+        "zh-TW": {
+            "description": "透過 VPM 一次安裝 AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator 和 VRCIcons。"
+        },
+        "ja-JP": {
+            "description": "VPM で AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator、VRCIcons をまとめてインストールします。"
+        },
+        "ko-KR": {
+            "description": "VPM으로 AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator 및 VRCIcons를 한 번에 설치합니다."
+        }
+    },
+    "bannerUrl": "vrclearn-banner.png",
+    "bannerDarkUrl": "vrclearn-banner-dark.png",
+    "faviconUrl": "https://vrclearn.github.io/Template-VPM-Listing/assets/favicon.png"
 }
