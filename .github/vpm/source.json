@@ -1,0 +1,32 @@
+{
+    "name": "UnityDecorator | VRCLearn",
+    "id": "io.github.vrclearn.unitydecorator",
+    "url": "https://vrclearn.github.io/UnityDecorator/index.json",
+    "author": {
+        "name": "VRCLearn",
+        "url": "https://github.com/VRCLearn",
+        "email": "vpm@vrclearn.com"
+    },
+    "description": "Install AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator and VRCIcons together with VPM.",
+    "infoLink": {
+        "url": "https://github.com/VRCLearn/UnityDecorator",
+        "text": "Source and documentation"
+    },
+    "repository": "VRCLearn/UnityDecorator",
+    "packages": {
+        "com.vrclearn.unitydecorator": "VRCLearn/UnityDecorator",
+        "com.vrclearn.animationdecorator": "VRCLearn/AnimationDecorator",
+        "com.vrclearn.hierarchydecorator": "VRCLearn/HierarchyDecorator",
+        "com.vrclearn.inspectordecorator": "VRCLearn/InspectorDecorator",
+        "com.vrclearn.projectdecorator": "VRCLearn/ProjectDecorator",
+        "com.vrclearn.vrcicons": "VRCLearn/VRCIcons"
+    },
+    "githubRepos": [
+        "VRCLearn/UnityDecorator",
+        "VRCLearn/AnimationDecorator",
+        "VRCLearn/HierarchyDecorator",
+        "VRCLearn/InspectorDecorator",
+        "VRCLearn/ProjectDecorator",
+        "VRCLearn/VRCIcons"
+    ]
+}
