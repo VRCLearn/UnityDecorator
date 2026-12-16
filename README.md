@@ -29,10 +29,10 @@ VPM installs the following packages automatically.
 
 | Package | Minimum version |
 | --- | --- |
-| AnimationDecorator | 1.0.0 |
-| HierarchyDecorator | 2.2.0 |
-| InspectorDecorator | 1.1.0 |
-| ProjectDecorator | 1.2.0 |
+| AnimationDecorator | 1.1.0 |
+| HierarchyDecorator | 2.3.0 |
+| InspectorDecorator | 1.2.0 |
+| ProjectDecorator | 1.3.0 |
 | VRCIcons | 1.0.0 |
 
 You can also install individual tools from the same repository. Each works independently of UnityDecorator.

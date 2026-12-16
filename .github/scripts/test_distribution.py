@@ -56,7 +56,7 @@ class DistributionTests(unittest.TestCase):
                     for path in self.package.rglob("*") if path.is_file()}
         result = self.build()
         manifest = json.loads(Path(result["manifest"]).read_bytes())
-        self.assertEqual(manifest["vpmDependencies"], {"com.vrclearn.animationdecorator": ">=1.0.0", "com.vrclearn.hierarchydecorator": ">=2.2.0", "com.vrclearn.inspectordecorator": ">=1.1.0", "com.vrclearn.projectdecorator": ">=1.2.0", "com.vrclearn.vrcicons": ">=1.0.0"})
+        self.assertEqual(manifest["vpmDependencies"], {"com.vrclearn.animationdecorator": ">=1.1.0", "com.vrclearn.hierarchydecorator": ">=2.3.0", "com.vrclearn.inspectordecorator": ">=1.2.0", "com.vrclearn.projectdecorator": ">=1.3.0", "com.vrclearn.vrcicons": ">=1.0.0"})
         self.assertEqual(manifest["dependencies"], {})
         self.assertEqual(manifest["sourceRevision"], "ab" * 20)
         self.assertEqual(manifest["repository"]["revision"], "ab" * 20)

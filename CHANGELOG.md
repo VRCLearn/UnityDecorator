@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-17
+
+### Changed
+
+- Update the minimum VPM versions for the four bundled tools.
+
 ### Fixed
 
 - Refresh the settings title and version when switching editor themes.
@@ -20,5 +26,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 - Synchronize Scene View MSAA between the preferences page and Scene view toolbar for the Built-in Render Pipeline.
 - Reset only UnityDecorator preferences from the page header or Tools menu.
 
-[Unreleased]: https://github.com/VRCLearn/UnityDecorator/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/VRCLearn/UnityDecorator/compare/1.1.0...HEAD
+[1.1.0]: https://github.com/VRCLearn/UnityDecorator/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/VRCLearn/UnityDecorator/releases/tag/1.0.0

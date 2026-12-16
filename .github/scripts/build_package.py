@@ -70,7 +70,7 @@ def encode_json(value: dict) -> bytes:
 
 def staged_manifest(output: Path, download_url: str | None, repository: str | None, revision: str | None) -> dict:
     manifest = json.loads((PACKAGE / "package.json").read_text(encoding="utf-8-sig"))
-    if manifest.get("name") != PACKAGE_ID or manifest.get("vpmDependencies") != {"com.vrclearn.animationdecorator": ">=1.0.0", "com.vrclearn.hierarchydecorator": ">=2.2.0", "com.vrclearn.inspectordecorator": ">=1.1.0", "com.vrclearn.projectdecorator": ">=1.2.0", "com.vrclearn.vrcicons": ">=1.0.0"}:
+    if manifest.get("name") != PACKAGE_ID or manifest.get("vpmDependencies") != {"com.vrclearn.animationdecorator": ">=1.1.0", "com.vrclearn.hierarchydecorator": ">=2.3.0", "com.vrclearn.inspectordecorator": ">=1.2.0", "com.vrclearn.projectdecorator": ">=1.3.0", "com.vrclearn.vrcicons": ">=1.0.0"}:
         raise ValueError("Expected UnityDecorator with the complete Decorator suite and VRCIcons.")
     if manifest.get("dependencies") != {}:
         raise ValueError("UnityDecorator must install independently via UPM.")

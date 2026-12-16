@@ -1,7 +1,7 @@
 {
     "name": "com.vrclearn.unitydecorator",
     "displayName": "UnityDecorator",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "unity": "2022.3",
     "description": "Bring the UnityDecorator suite together with shared preferences, update checks, Scene view MSAA and one-click VPM installation.",
     "keywords": [
@@ -17,10 +17,10 @@
     },
     "dependencies": {},
     "vpmDependencies": {
-        "com.vrclearn.animationdecorator": ">=1.0.0",
-        "com.vrclearn.hierarchydecorator": ">=2.2.0",
-        "com.vrclearn.inspectordecorator": ">=1.1.0",
-        "com.vrclearn.projectdecorator": ">=1.2.0",
+        "com.vrclearn.animationdecorator": ">=1.1.0",
+        "com.vrclearn.hierarchydecorator": ">=2.3.0",
+        "com.vrclearn.inspectordecorator": ">=1.2.0",
+        "com.vrclearn.projectdecorator": ">=1.3.0",
         "com.vrclearn.vrcicons": ">=1.0.0"
     },
     "localizations": {
@@ -51,5 +51,5 @@
     "documentationUrl": "https://github.com/VRCLearn/UnityDecorator#readme",
     "licensesUrl": "https://github.com/VRCLearn/UnityDecorator/blob/main/LICENSE.md",
     "changelogUrl": "https://github.com/VRCLearn/UnityDecorator/blob/main/CHANGELOG.md",
-    "url": "https://github.com/VRCLearn/UnityDecorator/releases/download/1.0.0/com.vrclearn.unitydecorator-1.0.0.zip"
+    "url": "https://github.com/VRCLearn/UnityDecorator/releases/download/1.1.0/com.vrclearn.unitydecorator-1.1.0.zip"
 }
