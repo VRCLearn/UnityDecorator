@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using System.Linq;
 using System.Reflection;
 using UnityEditor;
@@ -36,13 +37,29 @@ namespace VRCLearn.UnityDecorator.Tests
                     !Equals(before, language.GetValue(null)))
                     throw new InvalidOperationException("Scene View toggle changed unrelated settings.");
 
+                Undo.PerformUndo();
+                if ((bool)enabled.GetValue(null) != original)
+                    throw new InvalidOperationException("MSAA toggle did not undo.");
+                Undo.PerformRedo();
+                if ((bool)enabled.GetValue(null) == original)
+                    throw new InvalidOperationException("MSAA toggle did not redo.");
                 enabled.SetValue(null, true);
+                const string file = "UserSettings/UnityDecorator/UnityDecorator.Settings.asset";
+                string custom = File.ReadAllText(file);
                 var settings = menu.Assembly.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorSettings", true);
                 var instance = settings.GetProperty("instance", flags | BindingFlags.FlattenHierarchy).GetValue(null);
                 settings.GetMethod("RestoreDefaults", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(instance, null);
                 if ((bool)enabled.GetValue(null) || QualitySettings.antiAliasing != samples ||
                     !Equals(before, language.GetValue(null)))
                     throw new InvalidOperationException("UnityDecorator reset must only turn off Scene View MSAA.");
+                string reset = File.ReadAllText(file);
+                Undo.PerformUndo();
+                if (!(bool)enabled.GetValue(null) || File.ReadAllText(file) != custom)
+                    throw new InvalidOperationException("Undo did not restore the MSAA preference.");
+                Undo.PerformRedo();
+                if ((bool)enabled.GetValue(null) || File.ReadAllText(file) != reset || QualitySettings.antiAliasing != samples ||
+                    !Equals(before, language.GetValue(null)))
+                    throw new InvalidOperationException("Redo must only reset the MSAA preference.");
             }
             finally
             {

@@ -44,8 +44,8 @@ namespace VRCLearn.UnityDecorator.Editor
         internal static void RestoreDefaults()
         {
             if (EditorUtility.DisplayDialog(Text("Restore Default Settings"),
-                Text("Restore UnityDecorator defaults? Language and tool settings will be kept."),
-                Text("Restore"), Text("Cancel")))
+                    string.Format(Text("Restore the default settings for {0}? Your data, language and other tools’ settings will be kept."), "UnityDecorator"),
+                    Text("Restore"), Text("Cancel")))
                 UnityDecoratorSettings.instance.RestoreDefaults();
         }
     }

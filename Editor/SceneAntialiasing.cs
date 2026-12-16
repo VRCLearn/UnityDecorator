@@ -12,20 +12,45 @@ namespace VRCLearn.UnityDecorator.Editor
     {
         [SerializeField] private bool sceneMsaa;
 
-        internal void RestoreDefaults() => SceneMsaa = false;
+        [System.NonSerialized] private bool persisted;
+
+        private void OnEnable()
+        {
+            persisted = sceneMsaa;
+            Undo.undoRedoPerformed += RefreshAfterUndo;
+        }
+
+        private void OnDisable() => Undo.undoRedoPerformed -= RefreshAfterUndo;
+
+        private void RefreshAfterUndo()
+        {
+            if (sceneMsaa != persisted) Persist();
+        }
+
+        internal void RestoreDefaults() => SetMsaa(false, "Restore Default Settings");
 
         internal bool SceneMsaa
         {
             get => sceneMsaa;
-            set
-            {
-                if (sceneMsaa == value) return;
-                sceneMsaa = value;
-                Directory.CreateDirectory(Path.GetDirectoryName(GetFilePath()));
-                Save(true);
-                SceneAntialiasing.Refresh();
-                UnityEditorInternal.InternalEditorUtility.RepaintAllViews();
-            }
+            set => SetMsaa(value, "Scene View MSAA");
+        }
+
+        private void SetMsaa(bool value, string label)
+        {
+            if (sceneMsaa == value) return;
+            Undo.IncrementCurrentGroup();
+            Undo.RegisterCompleteObjectUndo(this, SettingsLocalization.Text(label));
+            sceneMsaa = value;
+            Persist();
+        }
+
+        private void Persist()
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(GetFilePath()));
+            Save(true);
+            persisted = sceneMsaa;
+            SceneAntialiasing.Refresh();
+            UnityEditorInternal.InternalEditorUtility.RepaintAllViews();
         }
     }
 

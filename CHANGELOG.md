@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+### Fixed
+
+- Undo and redo Scene View MSAA changes and preference resets without affecting project quality settings.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added
