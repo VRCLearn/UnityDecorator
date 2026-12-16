@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ### Fixed
 
+- Refresh the settings title and version when switching editor themes.
 - Undo and redo Scene View MSAA changes and preference resets without affecting project quality settings.
 - Open the UnityDecorator repository from the GitHub button on the suite preferences page.
 
