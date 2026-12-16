@@ -7,7 +7,8 @@ namespace VRCLearn.UnityDecorator.Editor
     internal static class UnityDecoratorPreferences
     {
         private const string Root = "Tools/UnityDecorator/";
-        private const int Order = 45;
+        // Keep the suite near the end of Tools even when installed alone.
+        private const int Order = 100030;
 
         [MenuItem(Root + "Settings", false, Order)]
         private static void Open() => SettingsService.OpenUserPreferences("UnityDecorator");
@@ -15,15 +16,15 @@ namespace VRCLearn.UnityDecorator.Editor
         private const string Locale = Root + "Language/";
         [MenuItem(Locale + "Auto", false, Order + 1)]
         private static void Auto() => Language = SettingsLanguage.Auto;
-        [MenuItem(Locale + "English", false, Order + 2)]
+        [MenuItem(Locale + "English", false, Order + 1)]
         private static void English() => Language = SettingsLanguage.English;
-        [MenuItem(Locale + "日本語", false, Order + 3)]
+        [MenuItem(Locale + "日本語", false, Order + 1)]
         private static void Japanese() => Language = SettingsLanguage.Japanese;
-        [MenuItem(Locale + "한국어", false, Order + 4)]
+        [MenuItem(Locale + "한국어", false, Order + 1)]
         private static void Korean() => Language = SettingsLanguage.Korean;
-        [MenuItem(Locale + "繁體中文", false, Order + 5)]
+        [MenuItem(Locale + "繁體中文", false, Order + 1)]
         private static void Traditional() => Language = SettingsLanguage.TraditionalChinese;
-        [MenuItem(Locale + "简体中文", false, Order + 6)]
+        [MenuItem(Locale + "简体中文", false, Order + 1)]
         private static void Simplified() => Language = SettingsLanguage.SimplifiedChinese;
 
         [MenuItem(Locale + "Auto", true)]
@@ -40,7 +41,7 @@ namespace VRCLearn.UnityDecorator.Editor
         }
 
         // Shared language belongs to the whole series. There are no package-only preferences yet.
-        [MenuItem(Root + "Restore Default Settings…", false, Order + 8)]
+        [MenuItem(Root + "Restore Default Settings…", false, Order + 2)]
         private static void RestoreDefaults() { }
 
         [MenuItem(Root + "Restore Default Settings…", true)]
