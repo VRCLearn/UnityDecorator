@@ -7,7 +7,7 @@
         "url": "https://github.com/VRCLearn",
         "email": "vpm@vrclearn.com"
     },
-    "description": "Install AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator and VRCIcons together with VPM.",
+    "description": "Install all four UnityDecorator tools and VRCIcons with VPM. Manage shared preferences and toggle Scene view MSAA in the Built-in Render Pipeline.",
     "infoLink": {
         "url": "https://github.com/VRCLearn/UnityDecorator",
         "text": "Source and documentation"
@@ -31,16 +31,16 @@
     ],
     "localizations": {
         "zh-CN": {
-            "description": "通过 VPM 一次安装 AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator 和 VRCIcons。"
+            "description": "通过 VPM 安装 UnityDecorator 四款工具和 VRCIcons，管理共享偏好设置，并在内置渲染管线中切换场景视图 MSAA。"
         },
         "zh-TW": {
-            "description": "透過 VPM 一次安裝 AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator 和 VRCIcons。"
+            "description": "透過 VPM 安裝 UnityDecorator 四款工具和 VRCIcons，管理共用偏好設定，並在內建算繪管線中切換場景視圖 MSAA。"
         },
         "ja-JP": {
-            "description": "VPM で AnimationDecorator、HierarchyDecorator、InspectorDecorator、ProjectDecorator、VRCIcons をまとめてインストールします。"
+            "description": "VPM で UnityDecorator の 4 つのツールと VRCIcons を一括導入し、共通設定の管理やビルトインレンダーパイプラインでのシーンビューの MSAA の切り替えができます。"
         },
         "ko-KR": {
-            "description": "VPM으로 AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator 및 VRCIcons를 한 번에 설치합니다."
+            "description": "VPM으로 UnityDecorator 도구 4개와 VRCIcons를 설치하고, 공통 설정을 관리하며 빌트인 렌더 파이프라인에서 씬 뷰 MSAA를 전환합니다."
         }
     },
     "bannerUrl": "vrclearn-banner.png",
