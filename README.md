@@ -1,17 +1,17 @@
 # UnityDecorator
 
-UnityDecorator 0.1.0 is an editor-only bundle for Unity 2022.3 or newer. It provides the shared settings page and Scene View anti-aliasing.
+UnityDecorator 1.0.0 is an editor-only bundle for Unity 2022.3 or newer. It provides the shared settings page and Scene View anti-aliasing.
 
 ## Install with VPM
 
-Once published, add the UnityDecorator repository to VCC or ALCOMD3 using `https://vrclearn.github.io/UnityDecorator/index.json`. VPM installs the four tools and VRCIcons as direct dependencies of **UnityDecorator**. Each tool also declares VRCIcons directly, so installing any one tool through VPM includes the icon pack.
+Add the UnityDecorator repository to VCC or ALCOMD3 using `https://vrclearn.github.io/UnityDecorator/index.json`. VPM installs the four tools and VRCIcons as direct dependencies of **UnityDecorator**. Each tool also declares VRCIcons directly, so installing any one tool through VPM includes the icon pack.
 
 | Package | Minimum version |
 | --- | --- |
 | AnimationDecorator | 1.0.0 |
-| HierarchyDecorator | 2.0.0 |
-| InspectorDecorator | 1.0.0 |
-| ProjectDecorator | 1.0.0 |
+| HierarchyDecorator | 2.2.0 |
+| InspectorDecorator | 1.1.0 |
+| ProjectDecorator | 1.2.0 |
 | VRCIcons | 1.0.0 |
 
 You can also install individual tools from the same repository. Each works independently of UnityDecorator.

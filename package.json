@@ -1,9 +1,9 @@
 {
     "name": "com.vrclearn.unitydecorator",
     "displayName": "UnityDecorator",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "unity": "2022.3",
-    "description": "Install AnimationDecorator, HierarchyDecorator, InspectorDecorator, ProjectDecorator and VRCIcons together with VPM.",
+    "description": "Install all four UnityDecorator tools and VRCIcons with VPM. Manage shared preferences and toggle Scene view MSAA in the Built-in Render Pipeline.",
     "keywords": [
         "editor",
         "unitydecorator",
@@ -18,10 +18,38 @@
     "dependencies": {},
     "vpmDependencies": {
         "com.vrclearn.animationdecorator": ">=1.0.0",
-        "com.vrclearn.hierarchydecorator": ">=2.0.0",
-        "com.vrclearn.inspectordecorator": ">=1.0.0",
-        "com.vrclearn.projectdecorator": ">=1.0.0",
+        "com.vrclearn.hierarchydecorator": ">=2.2.0",
+        "com.vrclearn.inspectordecorator": ">=1.1.0",
+        "com.vrclearn.projectdecorator": ">=1.2.0",
         "com.vrclearn.vrcicons": ">=1.0.0"
     },
-    "url": "https://github.com/VRCLearn/UnityDecorator/releases/download/0.1.0/com.vrclearn.unitydecorator-0.1.0.zip"
+    "localizations": {
+        "zh-CN": {
+            "displayName": "UnityDecorator",
+            "description": "通过 VPM 安装 UnityDecorator 四款工具和 VRCIcons，管理共享偏好设置，并在内置渲染管线中切换场景视图 MSAA。"
+        },
+        "zh-TW": {
+            "displayName": "UnityDecorator",
+            "description": "透過 VPM 安裝 UnityDecorator 四款工具和 VRCIcons，管理共用偏好設定，並在內建算繪管線中切換場景視圖 MSAA。"
+        },
+        "ja-JP": {
+            "displayName": "UnityDecorator",
+            "description": "VPM で UnityDecorator の 4 つのツールと VRCIcons を一括導入し、共通設定の管理やビルトインレンダーパイプラインでのシーンビューの MSAA の切り替えができます。"
+        },
+        "ko-KR": {
+            "displayName": "UnityDecorator",
+            "description": "VPM으로 UnityDecorator 도구 4개와 VRCIcons를 설치하고, 공통 설정을 관리하며 빌트인 렌더 파이프라인에서 씬 뷰 MSAA를 전환합니다."
+        }
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/VRCLearn/UnityDecorator.git"
+    },
+    "bugs": {
+        "url": "https://github.com/VRCLearn/UnityDecorator/issues"
+    },
+    "documentationUrl": "https://github.com/VRCLearn/UnityDecorator#readme",
+    "licensesUrl": "https://github.com/VRCLearn/UnityDecorator/blob/main/LICENSE.md",
+    "changelogUrl": "https://github.com/VRCLearn/UnityDecorator/blob/main/CHANGELOG.md",
+    "url": "https://github.com/VRCLearn/UnityDecorator/releases/download/1.0.0/com.vrclearn.unitydecorator-1.0.0.zip"
 }

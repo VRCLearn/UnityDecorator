@@ -1,10 +1,18 @@
 # Changelog
 
-## Unreleased
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-16
+
+### Added
 
 - Declare VRCIcons as a direct VPM dependency of UnityDecorator and include it in the combined repository.
-
 - Install AnimationDecorator, HierarchyDecorator, InspectorDecorator and ProjectDecorator together through VPM.
 - Provide shared language selection, settings navigation and manual update checks.
 - Synchronize Scene View MSAA between the preferences page and Scene view toolbar for the Built-in Render Pipeline.
 - Reset only UnityDecorator preferences from the page header or Tools menu.
+
+[Unreleased]: https://github.com/VRCLearn/UnityDecorator/compare/1.0.0...HEAD
+[1.0.0]: https://github.com/VRCLearn/UnityDecorator/releases/tag/1.0.0
