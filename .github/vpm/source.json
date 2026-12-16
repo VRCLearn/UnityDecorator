@@ -7,7 +7,7 @@
         "url": "https://github.com/VRCLearn",
         "email": "vpm@vrclearn.com"
     },
-    "description": "Install all four UnityDecorator tools and VRCIcons with VPM. Manage shared preferences and toggle Scene view MSAA in the Built-in Render Pipeline.",
+    "description": "Bring the UnityDecorator suite together with shared preferences, update checks, Scene view MSAA and one-click VPM installation.",
     "infoLink": {
         "url": "https://github.com/VRCLearn/UnityDecorator",
         "text": "Source and documentation"
@@ -31,16 +31,16 @@
     ],
     "localizations": {
         "zh-CN": {
-            "description": "通过 VPM 安装 UnityDecorator 四款工具和 VRCIcons，管理共享偏好设置，并在内置渲染管线中切换场景视图 MSAA。"
+            "description": "整合 UnityDecorator 系列，提供共享偏好设置、更新检查、场景视图 MSAA 和 VPM 一键安装。"
         },
         "zh-TW": {
-            "description": "透過 VPM 安裝 UnityDecorator 四款工具和 VRCIcons，管理共用偏好設定，並在內建算繪管線中切換場景視圖 MSAA。"
+            "description": "整合 UnityDecorator 系列，提供共用偏好設定、更新檢查、場景視圖 MSAA 和 VPM 一鍵安裝。"
         },
         "ja-JP": {
-            "description": "VPM で UnityDecorator の 4 つのツールと VRCIcons を一括導入し、共通設定の管理やビルトインレンダーパイプラインでのシーンビューの MSAA の切り替えができます。"
+            "description": "UnityDecorator シリーズをまとめて管理し、共通設定、更新の確認、シーンビューの MSAA、VPM での一括インストールを利用できます。"
         },
         "ko-KR": {
-            "description": "VPM으로 UnityDecorator 도구 4개와 VRCIcons를 설치하고, 공통 설정을 관리하며 빌트인 렌더 파이프라인에서 씬 뷰 MSAA를 전환합니다."
+            "description": "UnityDecorator 제품군을 통합하고 공통 설정, 업데이트 확인, 씬 뷰 MSAA 및 VPM 원클릭 설치를 제공합니다."
         }
     },
     "bannerUrl": "vrclearn-banner.png",
