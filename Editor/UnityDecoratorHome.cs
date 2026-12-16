@@ -315,13 +315,27 @@ namespace VRCLearn.UnityDecorator.Editor
 
         public override void OnGUI(string searchContext)
         {
-            DrawHeader(Root, suitePackage?.Version, Color.clear, null, "https://github.com/VRCLearn", this);
+            DrawHeader(Root, suitePackage?.Version, Color.clear, UnityDecoratorPreferences.RestoreDefaults, "https://github.com/VRCLearn", this);
             var row = Row(22);
             float width = Mathf.Min(155, row.width * 0.55f);
             GUI.Label(new Rect(row.x, row.y, row.width - width, 18), SettingsLocalization.Text("Language"));
             int selected = EditorGUI.Popup(new Rect(row.xMax - width, row.y, width, 18),
                 (int)SettingsLocalization.Language, SettingsLocalization.LanguageNames);
             SettingsLocalization.Language = (SettingsLanguage)selected;
+
+            var msaa = Row(22);
+            bool supported = SceneAntialiasing.Supported;
+            bool enabled = SceneAntialiasing.Enabled;
+            using (new EditorGUI.DisabledScope(!supported && !enabled))
+            {
+                var caption = new GUIContent(SettingsLocalization.Text("Scene View MSAA"),
+                    supported ? "" : SettingsLocalization.Text("Requires the Built-in Render Pipeline"));
+                var check = new Rect(msaa.xMax - 16, msaa.y, 16, 18);
+                var label = new Rect(msaa.x, msaa.y, Mathf.Max(0, msaa.width - 20), 18);
+                bool clicked = GUI.Button(label, caption, EditorStyles.label);
+                if (EditorGUI.Toggle(check, enabled) != enabled || clicked)
+                    SceneAntialiasing.Enabled = !enabled;
+            }
 
             if (suitePackage != null)
                 GUI.Label(suitePackage.DrawUpdate(Row(24)), Root);

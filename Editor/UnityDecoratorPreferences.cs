@@ -40,11 +40,13 @@ namespace VRCLearn.UnityDecorator.Editor
             return true;
         }
 
-        // Shared language belongs to the whole series. There are no package-only preferences yet.
         [MenuItem(Root + "Restore Default Settings…", false, Order + 2)]
-        private static void RestoreDefaults() { }
-
-        [MenuItem(Root + "Restore Default Settings…", true)]
-        private static bool CanRestoreDefaults() => false;
+        internal static void RestoreDefaults()
+        {
+            if (EditorUtility.DisplayDialog(Text("Restore Default Settings"),
+                Text("Restore UnityDecorator defaults? Language and tool settings will be kept."),
+                Text("Restore"), Text("Cancel")))
+                UnityDecoratorSettings.instance.RestoreDefaults();
+        }
     }
 }

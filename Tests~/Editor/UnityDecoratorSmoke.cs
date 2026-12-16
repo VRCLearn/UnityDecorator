@@ -20,8 +20,34 @@ namespace VRCLearn.UnityDecorator.Tests
             if (pages.Any(p => p.settingsPath == "UnityDecorator/UnityDecorator"))
                 throw new InvalidOperationException("Duplicate series settings page.");
             var menu = Type.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorPreferences, VRCLearn.UnityDecorator.Editor", true);
-            if ((bool)menu.GetMethod("CanRestoreDefaults", flags).Invoke(null, null))
-                throw new InvalidOperationException("Shared language must be excluded from package reset.");
+            if (menu.GetMethod("RestoreDefaults", flags) == null)
+                throw new InvalidOperationException("Missing UnityDecorator reset command.");
+            var msaa = menu.Assembly.GetType("VRCLearn.UnityDecorator.Editor.SceneAntialiasing", true);
+            var enabled = msaa.GetProperty("Enabled", flags);
+            var language = menu.Assembly.GetType("VRCLearn.UnityDecorator.Editor.SettingsLocalization", true)
+                .GetProperty("Language", flags);
+            var before = language.GetValue(null);
+            int samples = QualitySettings.antiAliasing;
+            bool original = (bool)enabled.GetValue(null);
+            try
+            {
+                enabled.SetValue(null, !original);
+                if ((bool)enabled.GetValue(null) == original || QualitySettings.antiAliasing != samples ||
+                    !Equals(before, language.GetValue(null)))
+                    throw new InvalidOperationException("Scene View toggle changed unrelated settings.");
+
+                enabled.SetValue(null, true);
+                var settings = menu.Assembly.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorSettings", true);
+                var instance = settings.GetProperty("instance", flags | BindingFlags.FlattenHierarchy).GetValue(null);
+                settings.GetMethod("RestoreDefaults", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(instance, null);
+                if ((bool)enabled.GetValue(null) || QualitySettings.antiAliasing != samples ||
+                    !Equals(before, language.GetValue(null)))
+                    throw new InvalidOperationException("UnityDecorator reset must only turn off Scene View MSAA.");
+            }
+            finally
+            {
+                enabled.SetValue(null, original);
+            }
             var home = Type.GetType("VRCLearn.UnityDecorator.Editor.UnityDecoratorHome, VRCLearn.UnityDecorator.Editor", true);
             if (root.GetType() != home)
                 throw new InvalidOperationException("The installed suite must own the shared preferences page.");

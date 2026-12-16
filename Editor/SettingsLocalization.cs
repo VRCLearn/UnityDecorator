@@ -26,6 +26,9 @@ namespace VRCLearn.UnityDecorator.Editor
 
         private static readonly Dictionary<string, string[]> Translations = new Dictionary<string, string[]>
         {
+            { "Scene View MSAA", new[] { "シーンビューの MSAA", "씬 뷰 MSAA", "場景視窗抗鋸齒（MSAA）", "场景视图抗锯齿（MSAA）" } },
+            { "Requires the Built-in Render Pipeline", new[] { "ビルトインレンダーパイプラインが必要です", "빌트인 렌더 파이프라인이 필요합니다", "需要內建渲染管線", "需要内置渲染管线" } },
+            { "Restore UnityDecorator defaults? Language and tool settings will be kept.", new[] { "UnityDecorator を既定に戻しますか？言語と各ツールの設定は保持されます。", "UnityDecorator를 초기화할까요? 언어와 각 도구의 설정은 유지됩니다.", "要還原 UnityDecorator 的預設設定嗎？語言和各工具的設定將會保留。", "要恢复 UnityDecorator 的默认设置吗？将保留语言和各工具的设置。" } },
             { "Language", new[] { "言語", "언어", "語言", "语言" } },
             { "Restore Defaults", new[] { "既定に戻す", "기본값 복원", "恢復預設", "恢复默认" } },
             { "No settings to reset", new[] { "リセットできる設定はありません", "초기화할 설정이 없습니다", "沒有可重設的設定", "暂无可重置的设置" } },
