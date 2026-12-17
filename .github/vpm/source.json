@@ -43,7 +43,11 @@
             "description": "UnityDecorator 제품군을 통합하고 공통 설정, 업데이트 확인, 씬 뷰 MSAA 및 VPM 원클릭 설치를 제공합니다."
         }
     },
-    "bannerUrl": "vrclearn-banner.png",
-    "bannerDarkUrl": "vrclearn-banner-dark.png",
-    "faviconUrl": "https://vrclearn.github.io/Template-VPM-Listing/assets/favicon.png"
+    "theme": {
+        "color": "#A78BFA",
+        "variant": "tonal-spot"
+    },
+    "bannerUrl": "unitydecorator-banner.png",
+    "bannerDarkUrl": "unitydecorator-banner-dark.png",
+    "faviconUrl": "favicon.png"
 }
