@@ -1,6 +1,6 @@
 # UnityDecorator
 
-<a href="https://github.com/VRCLearn/UnityDecorator"><img src="https://raw.githubusercontent.com/VRCLearn/UnityDecorator/main/Documentation~/UnityDecorator.svg" align="right" width="84" height="60" alt="UnityDecorator"></a>
+<a href="https://github.com/VRCLearn/UnityDecorator"><img src="https://raw.githubusercontent.com/VRCLearn/UnityDecorator/main/Packages/com.vrclearn.unitydecorator/Documentation~/UnityDecorator.svg" align="right" width="84" height="60" alt="UnityDecorator"></a>
 
 [![Latest release](https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?color=63738a)](https://github.com/VRCLearn/UnityDecorator/releases/latest)
 ![Unity 2022.3 or newer](https://img.shields.io/badge/Unity-2022.3%2B-555555)
@@ -42,10 +42,10 @@ You can also install individual tools from the same repository. Each works indep
 In Package Manager, choose **Add package from git URL** and enter the URL below. Append `#` and a [release tag](https://github.com/VRCLearn/UnityDecorator/releases) to pin a version.
 
 ```text
-https://github.com/VRCLearn/UnityDecorator.git
+https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unitydecorator
 ```
 
-For a local checkout, choose **Add package from disk** and select `package.json`.
+For a local checkout, choose **Add package from disk** and select `Packages/com.vrclearn.unitydecorator/package.json`.
 
 ### UnityPackage
 
