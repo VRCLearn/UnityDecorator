@@ -12,23 +12,6 @@
         "url": "https://github.com/VRCLearn/UnityDecorator",
         "text": "Source and documentation"
     },
-    "repository": "VRCLearn/UnityDecorator",
-    "packages": {
-        "com.vrclearn.unitydecorator": "VRCLearn/UnityDecorator",
-        "com.vrclearn.animationdecorator": "VRCLearn/AnimationDecorator",
-        "com.vrclearn.hierarchydecorator": "VRCLearn/HierarchyDecorator",
-        "com.vrclearn.inspectordecorator": "VRCLearn/InspectorDecorator",
-        "com.vrclearn.projectdecorator": "VRCLearn/ProjectDecorator",
-        "com.vrclearn.vrcicons": "VRCLearn/VRCIcons"
-    },
-    "githubRepos": [
-        "VRCLearn/UnityDecorator",
-        "VRCLearn/AnimationDecorator",
-        "VRCLearn/HierarchyDecorator",
-        "VRCLearn/InspectorDecorator",
-        "VRCLearn/ProjectDecorator",
-        "VRCLearn/VRCIcons"
-    ],
     "localizations": {
         "zh-CN": {
             "description": "整合 UnityDecorator 系列，提供共享偏好设置、更新检查、场景视图 MSAA 和 VPM 一键安装。"
@@ -47,7 +30,48 @@
         "color": "#A78BFA",
         "variant": "tonal-spot"
     },
-    "bannerUrl": "unitydecorator-banner.png",
-    "bannerDarkUrl": "unitydecorator-banner-dark.png",
-    "faviconUrl": "favicon.png"
+    "bannerUrl": "website/banner.png",
+    "bannerDarkUrl": "website/banner-dark.png",
+    "faviconUrl": "website/favicon.png",
+    "stableOnly": true,
+    "githubRepos": [
+        {
+            "repo": "VRCLearn/UnityDecorator",
+            "packages": [
+                "com.vrclearn.unitydecorator"
+            ]
+        }
+    ],
+    "vpmRepos": [
+        {
+            "url": "https://vrclearn.github.io/AnimationDecorator/index.json",
+            "packages": [
+                "com.vrclearn.animationdecorator"
+            ]
+        },
+        {
+            "url": "https://vrclearn.github.io/HierarchyDecorator/index.json",
+            "packages": [
+                "com.vrclearn.hierarchydecorator"
+            ]
+        },
+        {
+            "url": "https://vrclearn.github.io/InspectorDecorator/index.json",
+            "packages": [
+                "com.vrclearn.inspectordecorator"
+            ]
+        },
+        {
+            "url": "https://vrclearn.github.io/ProjectDecorator/index.json",
+            "packages": [
+                "com.vrclearn.projectdecorator"
+            ]
+        },
+        {
+            "url": "https://vrclearn.github.io/VRCIcons/index.json",
+            "packages": [
+                "com.vrclearn.vrcicons"
+            ]
+        }
+    ]
 }
