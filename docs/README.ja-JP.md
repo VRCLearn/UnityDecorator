@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">English</a> &nbsp; · &nbsp; <strong>日本語</strong> &nbsp; · &nbsp; <a href="README.ko.md">한국어</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="README.zh-TW.md">繁體中文</a>
+  <a href="../README.md">English</a> &nbsp; · &nbsp; <strong>日本語</strong> &nbsp; · &nbsp; <a href="README.ko-KR.md">한국어</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<h1 align="center"><img src="ja/overview.svg" width="100%" alt="UnityDecorator · 4 つのツールの共通設定 シーンビューのアンチエイリアス"></h1>
+<h1 align="center"><img src="assets/demos/ja-JP/overview.svg" width="100%" alt="UnityDecorator · 4 つのツールの共通設定 シーンビューのアンチエイリアス"></h1>
 
 <p align="center">
-  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="ja/vpm.svg" alt="VPM でインストール"></a>
-  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="ja/download.svg" alt=".unitypackage をダウンロード"></a>
-  <a href="#install-via-git"><img src="ja/upm.svg" alt="Git でインストール"></a>
+  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="assets/buttons/ja-JP/vpm.svg" alt="VPM でインストール"></a>
+  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="assets/buttons/ja-JP/download.svg" alt=".unitypackage をダウンロード"></a>
+  <a href="#install-via-git"><img src="assets/buttons/ja-JP/upm.svg" alt="Git でインストール"></a>
 </p>
 
 <p align="center">Unity 2022.3+ &nbsp; · &nbsp; エディター専用 &nbsp; · &nbsp; <a href="#installation">インストール</a> &nbsp; · &nbsp; <a href="#usage">使い方</a></p>
@@ -24,19 +24,19 @@
 
 **Tools → UnityDecorator → Settings** または **Preferences → UnityDecorator** を開きます。ページ上部で言語を選ぶと、インストール済みのすべての Decorator ツールに反映されます。
 
-<p align="center"><img src="ja/settings.svg" alt="ツール全体の言語を切り替える"></p>
+<p align="center"><img src="assets/demos/ja-JP/settings.svg" alt="ツール全体の言語を切り替える"></p>
 
 ### 各ツールの設定と更新
 
 一覧でツールを選ぶと、その設定画面が開きます。名前の横に現在のバージョンが表示されます。同じ行の更新確認ボタンで、そのツールだけの更新を確認できます。
 
-<p align="center"><img src="ja/updates.svg" alt="ツールごとに更新を確認"></p>
+<p align="center"><img src="assets/demos/ja-JP/updates.svg" alt="ツールごとに更新を確認"></p>
 
 ### シーンビューのアンチエイリアス
 
 ビルトインレンダーパイプラインでは、シーンビューの **MSAA** または言語欄の下の **Scene View MSAA** で切り替えます。初期値はオフで、すべてのシーンビューに反映されます。ゲームビュー、品質設定、シーンアセットには影響しません。
 
-<p align="center"><img src="ja/msaa.svg" alt="シーンビューのアンチエイリアス"></p>
+<p align="center"><img src="assets/demos/ja-JP/msaa.svg" alt="シーンビューのアンチエイリアス"></p>
 
 <a id="installation" name="installation"></a>
 

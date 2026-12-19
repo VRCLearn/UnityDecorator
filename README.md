@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> &nbsp; · &nbsp; <a href="Documentation~/README.ja.md">日本語</a> &nbsp; · &nbsp; <a href="Documentation~/README.ko.md">한국어</a> &nbsp; · &nbsp; <a href="Documentation~/README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="Documentation~/README.zh-TW.md">繁體中文</a>
+  <strong>English</strong> &nbsp; · &nbsp; <a href="docs/README.ja-JP.md">日本語</a> &nbsp; · &nbsp; <a href="docs/README.ko-KR.md">한국어</a> &nbsp; · &nbsp; <a href="docs/README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="docs/README.zh-TW.md">繁體中文</a>
 </p>
 
-<h1 align="center"><img src="Documentation~/overview.svg" width="100%" alt="UnityDecorator · Shared settings for four tools. Anti-aliasing for the Scene view."></h1>
+<h1 align="center"><img src="docs/assets/demos/en-US/overview.svg" width="100%" alt="UnityDecorator · Shared settings for four tools. Anti-aliasing for the Scene view."></h1>
 
 <p align="center">
-  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="Documentation~/vpm.svg" alt="Install with VPM"></a>
-  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="Documentation~/download.svg" alt="Download .unitypackage"></a>
-  <a href="#install-via-git"><img src="Documentation~/upm.svg" alt="Install via Git"></a>
+  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="docs/assets/buttons/en-US/vpm.svg" alt="Install with VPM"></a>
+  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="docs/assets/buttons/en-US/download.svg" alt="Download .unitypackage"></a>
+  <a href="#install-via-git"><img src="docs/assets/buttons/en-US/upm.svg" alt="Install via Git"></a>
 </p>
 
 <p align="center">Unity 2022.3+ &nbsp; · &nbsp; Editor only &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#usage">User guide</a></p>
@@ -24,19 +24,19 @@
 
 Open **Tools → UnityDecorator → Settings** or **Preferences → UnityDecorator**. Choose a language at the top of the page to apply it to all installed Decorator tools.
 
-<p align="center"><img src="Documentation~/settings.svg" alt="One language across the suite"></p>
+<p align="center"><img src="docs/assets/demos/en-US/settings.svg" alt="One language across the suite"></p>
 
 ### Tool settings and updates
 
 Select a tool in the list to open its preferences. The version appears beside its name. Click **Check for Updates** on the same row to check just that tool.
 
-<p align="center"><img src="Documentation~/updates.svg" alt="Check one tool for updates"></p>
+<p align="center"><img src="docs/assets/demos/en-US/updates.svg" alt="Check one tool for updates"></p>
 
 ### Scene view anti-aliasing
 
 In the Built-in Render Pipeline, click **MSAA** in the Scene view or toggle **Scene View MSAA** under Language. The switch starts off and affects all Scene views. It leaves the Game view, project quality settings and scene assets unchanged.
 
-<p align="center"><img src="Documentation~/msaa.svg" alt="Scene view anti-aliasing"></p>
+<p align="center"><img src="docs/assets/demos/en-US/msaa.svg" alt="Scene view anti-aliasing"></p>
 
 ## Installation
 

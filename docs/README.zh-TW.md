@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">English</a> &nbsp; · &nbsp; <a href="README.ja.md">日本語</a> &nbsp; · &nbsp; <a href="README.ko.md">한국어</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <strong>繁體中文</strong>
+  <a href="../README.md">English</a> &nbsp; · &nbsp; <a href="README.ja-JP.md">日本語</a> &nbsp; · &nbsp; <a href="README.ko-KR.md">한국어</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <strong>繁體中文</strong>
 </p>
 
-<h1 align="center"><img src="zh-TW/overview.svg" width="100%" alt="UnityDecorator · 四款工具，共用一組偏好設定 場景檢視反鋸齒"></h1>
+<h1 align="center"><img src="assets/demos/zh-TW/overview.svg" width="100%" alt="UnityDecorator · 四款工具，共用一組偏好設定 場景檢視反鋸齒"></h1>
 
 <p align="center">
-  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="zh-TW/vpm.svg" alt="透過 VPM 安裝"></a>
-  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="zh-TW/download.svg" alt="下載 .unitypackage"></a>
-  <a href="#install-via-git"><img src="zh-TW/upm.svg" alt="透過 Git 安裝"></a>
+  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="assets/buttons/zh-TW/vpm.svg" alt="透過 VPM 安裝"></a>
+  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="assets/buttons/zh-TW/download.svg" alt="下載 .unitypackage"></a>
+  <a href="#install-via-git"><img src="assets/buttons/zh-TW/upm.svg" alt="透過 Git 安裝"></a>
 </p>
 
 <p align="center">Unity 2022.3+ &nbsp; · &nbsp; 僅限編輯器 &nbsp; · &nbsp; <a href="#installation">安裝</a> &nbsp; · &nbsp; <a href="#usage">使用指南</a></p>
@@ -24,19 +24,19 @@
 
 開啟 **Tools → UnityDecorator → Settings** 或 **Preferences → UnityDecorator**，在頁面頂端選擇語言，所有已安裝的 Decorator 工具都會同步切換。
 
-<p align="center"><img src="zh-TW/settings.svg" alt="統一切換介面語言"></p>
+<p align="center"><img src="assets/demos/zh-TW/settings.svg" alt="統一切換介面語言"></p>
 
 ### 工具設定與更新
 
 點選清單中的工具即可開啟其偏好設定。名稱旁會顯示目前版本，點選同一列的「檢查更新」即可單獨檢查這款工具。
 
-<p align="center"><img src="zh-TW/updates.svg" alt="單獨檢查更新"></p>
+<p align="center"><img src="assets/demos/zh-TW/updates.svg" alt="單獨檢查更新"></p>
 
 ### 場景檢視反鋸齒
 
 使用內建渲染管線時，點選場景檢視中的 **MSAA**，也可在語言選項下方切換。預設關閉，所有場景檢視共用同一開關。遊戲檢視、專案品質設定和場景資源均維持原狀。
 
-<p align="center"><img src="zh-TW/msaa.svg" alt="場景檢視反鋸齒"></p>
+<p align="center"><img src="assets/demos/zh-TW/msaa.svg" alt="場景檢視反鋸齒"></p>
 
 <a id="installation" name="installation"></a>
 
