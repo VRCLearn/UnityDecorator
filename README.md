@@ -1,43 +1,65 @@
-# UnityDecorator
+<p align="center">
+  <a href="https://github.com/VRCLearn/UnityDecorator"><img src="Packages/com.vrclearn.unitydecorator/Documentation~/UnityDecorator.svg" width="84" alt="UnityDecorator"></a>
+</p>
 
-<a href="https://github.com/VRCLearn/UnityDecorator"><img src="https://raw.githubusercontent.com/VRCLearn/UnityDecorator/main/Packages/com.vrclearn.unitydecorator/Documentation~/UnityDecorator.svg" align="right" width="84" height="60" alt="UnityDecorator"></a>
+<p align="center">
+  <strong>English</strong> &nbsp; · &nbsp; <a href="Documentation~/README.ja.md">日本語</a> &nbsp; · &nbsp; <a href="Documentation~/README.ko.md">한국어</a> &nbsp; · &nbsp; <a href="Documentation~/README.zh-CN.md">简体中文</a> &nbsp; · &nbsp; <a href="Documentation~/README.zh-TW.md">繁體中文</a>
+</p>
 
-[![Latest release](https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?color=63738a)](https://github.com/VRCLearn/UnityDecorator/releases/latest)
-![Unity 2022.3 or newer](https://img.shields.io/badge/Unity-2022.3%2B-555555)
-[![MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-555555)](#license)
-[![Install via VPM](https://img.shields.io/badge/VPM-Install-63738a)](https://vrclearn.github.io/UnityDecorator/)
+<h1 align="center"><img src="Documentation~/overview.svg" width="100%" alt="UnityDecorator · Shared settings for four tools. Anti-aliasing for the Scene view."></h1>
 
-Bring the UnityDecorator suite together with shared preferences, update checks, Scene view MSAA and one-click VPM installation.
+<p align="center">
+  <a href="https://vrclearn.github.io/UnityDecorator/"><img src="Documentation~/vpm.svg" alt="Install with VPM"></a>
+  <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="Documentation~/download.svg" alt="Download .unitypackage"></a>
+  <a href="#install-via-git"><img src="Documentation~/upm.svg" alt="Install via Git"></a>
+</p>
+
+<p align="center">Unity 2022.3+ &nbsp; · &nbsp; Editor only &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#usage">User guide</a></p>
+
+**Install with VPM** to get all four tools and VRCIcons together. Git and `.unitypackage` install only shared settings and Scene view MSAA.
 
 ## Features
 
-- Install all four tools and VRCIcons together through VPM.
-- Choose a shared language and check for updates for each installed tool.
-- Toggle Scene view anti-aliasing in the Built-in Render Pipeline.
+### One language across the suite
 
-## Requirements
+Open **Tools → UnityDecorator → Settings** or **Preferences → UnityDecorator**. Choose a language at the top of the page to apply it to all installed Decorator tools.
 
-Unity **2022.3 or newer**. UnityDecorator runs only in the Unity Editor. Install one copy per project.
+<p align="center"><img src="Documentation~/settings.svg" alt="One language across the suite"></p>
+
+### Tool settings and updates
+
+Select a tool in the list to open its preferences. The version appears beside its name. Click **Check for Updates** on the same row to check just that tool.
+
+<p align="center"><img src="Documentation~/updates.svg" alt="Check one tool for updates"></p>
+
+### Scene view anti-aliasing
+
+In the Built-in Render Pipeline, click **MSAA** in the Scene view or toggle **Scene View MSAA** under Language. The switch starts off and affects all Scene views. It leaves the Game view, project quality settings and scene assets unchanged.
+
+<p align="center"><img src="Documentation~/msaa.svg" alt="Scene view anti-aliasing"></p>
 
 ## Installation
 
+Requires **Unity 2022.3 or newer**. Install once per project. The tools run only in the Editor.
+
 ### VPM
 
-Open the [VPM repository](https://vrclearn.github.io/UnityDecorator/), add it to VCC or ALCOMD3, then install **UnityDecorator**. To add the repository manually, use `https://vrclearn.github.io/UnityDecorator/index.json`.
+**Using VCC or ALCOMD3?** [Add the VPM repository](https://vrclearn.github.io/UnityDecorator/), then install **UnityDecorator** in your project.
 
-VPM installs the following packages automatically.
+<details>
+<summary><strong>Manual VPM repository URL</strong></summary>
 
-| Package | Minimum version |
-| --- | --- |
-| AnimationDecorator | 1.1.0 |
-| HierarchyDecorator | 2.3.0 |
-| InspectorDecorator | 1.2.0 |
-| ProjectDecorator | 1.3.0 |
-| VRCIcons | 1.0.0 |
+Copy this URL into your package manager.
 
-You can also install individual tools from the same repository. Each works independently of UnityDecorator.
+```text
+https://vrclearn.github.io/UnityDecorator/index.json
+```
 
-### Unity Package Manager
+</details>
+
+You can also install tools individually from the same repository. Each works on its own. See [package.json](Packages/com.vrclearn.unitydecorator/package.json) for the minimum versions installed by VPM.
+
+### Install via Git
 
 In Package Manager, choose **Add package from git URL** and enter the URL below. Append `#` and a [release tag](https://github.com/VRCLearn/UnityDecorator/releases) to pin a version.
 
@@ -47,45 +69,26 @@ https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unity
 
 For a local checkout, choose **Add package from disk** and select `Packages/com.vrclearn.unitydecorator/package.json`.
 
-### UnityPackage
+<details>
+<summary><strong>UnityPackage · direct download</strong></summary>
 
 Download the `.unitypackage` from the [latest release](https://github.com/VRCLearn/UnityDecorator/releases/latest) and import it into Unity. The files appear under `Assets/VRCLearn/UnityDecorator`.
 
-**UPM and UnityPackage** do not install VPM dependencies. These methods install the shared settings page and Scene view MSAA. Install each additional tool separately.
-
-## Getting Started
-
-Open **Tools → UnityDecorator → Settings** or select **UnityDecorator** in Preferences.
-
-Select an installed tool to open its preferences, or use **Check for Updates** to check its version.
+</details>
 
 ## Usage
 
-### Shared settings
+If the button is hidden, enable **UnityDecorator** in the Scene view **Overlays** menu. MSAA uses the project sample count or requests 4× if disabled in the project. Actual samples depend on device support. Use one Scene view MSAA tool at a time.
 
-Choose **Language** on the UnityDecorator preferences page to change the language across the suite. Use **Check for Updates** beside an installed tool to look for a newer release.
+### Reset preferences
 
-### Scene View anti-aliasing
+The header’s **Restore Defaults** button and **Tools → UnityDecorator → Restore Default Settings** turn off MSAA without changing the shared language or individual tool settings. The MSAA preference is stored in
 
-Toggle **Scene View MSAA** below **Language** on the UnityDecorator preferences page or click **MSAA** on the Scene view overlay. If the overlay is hidden, enable UnityDecorator in the Scene view Overlays menu.
-
-The switch is off by default and shared across Scene views. The Built-in Render Pipeline uses the project MSAA sample count, requesting 4× when project MSAA is off. Actual samples depend on device support. Project quality settings, Game view and scene assets are unchanged. Use only one Scene view MSAA tool at a time.
-
-## Preferences and Data
-
-The Scene view MSAA preference is stored in `UserSettings/UnityDecorator/UnityDecorator.Settings.asset`. **Restore Defaults** in the page header or **Tools → UnityDecorator → Restore Default Settings** turns off Scene View MSAA and leaves the shared language and all four tools unchanged.
+`UserSettings/UnityDecorator/UnityDecorator.Settings.asset`
 
 ## UnityDecorator Suite
 
-| Package | Purpose |
-| --- | --- |
-| **[UnityDecorator](https://github.com/VRCLearn/UnityDecorator)** | Suite installation, shared preferences and Scene view MSAA |
-| [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) | Animator layers, state labels and node colors |
-| [HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) | Hierarchy controls, bookmarks and tree guides |
-| [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) | Component tools, bookmarks and Play Mode edits |
-| [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) | Folder colors, icons and navigation |
-
-[VRCIcons](https://github.com/VRCLearn/VRCIcons) is a companion icon library for VRChat and Modular Avatar.
+[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
 
 ## License
 

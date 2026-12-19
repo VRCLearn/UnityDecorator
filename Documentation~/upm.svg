@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="48" viewBox="0 0 154 48" lang="en">
+  <title>Install via Git</title>
+  <style>
+    rect { fill:none; stroke:#757680 }
+    path { stroke:#292c37 }
+    text { fill:#292c37 }
+    @media (prefers-color-scheme: dark) {
+      rect { fill:none; stroke:#92939e }
+      path { stroke:#f2f2fb }
+      text { fill:#f2f2fb }
+    }
+  </style>
+  <rect x="2.5" y="4.5" width="149" height="39" rx="19.5"/>
+  <path transform="translate(18 15) scale(.75)" d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3l-4 18" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="29" font-family="Roboto,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing=".1">Install via Git</text>
+</svg>
