@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="174" height="48" viewBox="0 0 174 48" lang="en-US">
   <title>Install with VPM</title>
   <style>
-    rect { fill:#292c37;  }
+    rect { fill:#5b5e6c;  }
     path { stroke:#ffffff }
     text { fill:#ffffff }
     @media (prefers-color-scheme: dark) {
-      rect { fill:#f2f2fb;  }
-      path { stroke:#191b24 }
-      text { fill:#191b24 }
+      rect { fill:#c3c6d6;  }
+      path { stroke:#2c303d }
+      text { fill:#2c303d }
     }
   </style>
   <rect x="2" y="4" width="170" height="40" rx="20"/>

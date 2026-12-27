@@ -27,8 +27,8 @@
         }
     },
     "theme": {
-        "color": "#A78BFA",
-        "variant": "tonal-spot"
+        "color": "#292C37",
+        "variant": "neutral"
     },
     "bannerUrl": "website/banner.png",
     "bannerDarkUrl": "website/banner-dark.png",
