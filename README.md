@@ -18,7 +18,7 @@
   <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?label=version&amp;color=5b5e6c" alt="Version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; Editor only &nbsp; · &nbsp; <a href="docs/guide.en-US.md#installation">Installation</a> &nbsp; · &nbsp; <a href="docs/guide.en-US.md">Getting started</a>
 </p>
 
-**Install with VPM** to get all four tools and VRCIcons together. Git and `.unitypackage` install only shared settings and Scene view MSAA.
+**Install with VPM** to get all four tools, EditorIcons and VRCIcons together. Git and `.unitypackage` install only shared settings and Scene view MSAA.
 
 ## Features
 
@@ -50,7 +50,7 @@ https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unity
 
 ## UnityDecorator Suite
 
-[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
+[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [EditorIcons](https://github.com/VRCLearn/EditorIcons) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
 
 ## License
 

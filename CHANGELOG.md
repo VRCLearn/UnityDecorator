@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-28
+
+### Changed
+
+- Require AnimationDecorator 1.1.1, HierarchyDecorator 2.4.0, InspectorDecorator 1.3.0 and ProjectDecorator 1.3.1 for the shared icon workflow.
+- Include EditorIcons 1.0.0 and require VRCIcons 1.3.0 or later for VPM installs.
+
 ## [1.1.0] - 2026-12-17
 
 ### Changed

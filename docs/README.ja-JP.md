@@ -18,7 +18,7 @@
   <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?label=version&amp;color=5b5e6c" alt="Version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; エディター専用 &nbsp; · &nbsp; <a href="guide.ja-JP.md#installation">インストール</a> &nbsp; · &nbsp; <a href="guide.ja-JP.md">はじめに</a>
 </p>
 
-**VPM でインストール**すると、4 つのツールと VRCIcons が一緒に入ります。Git と `.unitypackage` で追加されるのは共通設定とシーンビューの MSAA のみです。
+**VPM でインストール**すると、4 つのツール、EditorIcons、VRCIcons が一緒に入ります。Git と `.unitypackage` で追加されるのは共通設定とシーンビューの MSAA のみです。
 
 ## 主な機能
 
@@ -52,7 +52,7 @@ https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unity
 
 ## UnityDecorator ツールセット
 
-[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
+[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [EditorIcons](https://github.com/VRCLearn/EditorIcons) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
 
 ## ライセンス
 

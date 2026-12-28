@@ -18,7 +18,7 @@
   <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?label=version&amp;color=5b5e6c" alt="Version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; 仅限编辑器 &nbsp; · &nbsp; <a href="guide.zh-CN.md#installation">安装</a> &nbsp; · &nbsp; <a href="guide.zh-CN.md">使用指南</a>
 </p>
 
-**通过 VPM 安装**可一次装齐四款工具和 VRCIcons。Git 和 `.unitypackage` 仅安装共享设置与场景视图 MSAA。
+**通过 VPM 安装**可一次装齐四款工具、EditorIcons 和 VRCIcons。Git 和 `.unitypackage` 仅安装共享设置与场景视图 MSAA。
 
 ## 主要功能
 
@@ -52,7 +52,7 @@ https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unity
 
 ## UnityDecorator 套件
 
-[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
+[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [EditorIcons](https://github.com/VRCLearn/EditorIcons) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
 
 ## 许可证
 

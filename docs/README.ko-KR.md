@@ -18,7 +18,7 @@
   <a href="https://github.com/VRCLearn/UnityDecorator/releases/latest"><img src="https://img.shields.io/github/v/release/VRCLearn/UnityDecorator?label=version&amp;color=5b5e6c" alt="Version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; 에디터 전용 &nbsp; · &nbsp; <a href="guide.ko-KR.md#installation">설치</a> &nbsp; · &nbsp; <a href="guide.ko-KR.md">시작하기</a>
 </p>
 
-**VPM으로 설치**하면 도구 4개와 VRCIcons가 함께 설치됩니다. Git과 `.unitypackage`는 공통 설정과 씬 뷰 MSAA만 설치합니다.
+**VPM으로 설치**하면 도구 4개와 EditorIcons 및 VRCIcons가 함께 설치됩니다. Git과 `.unitypackage`는 공통 설정과 씬 뷰 MSAA만 설치합니다.
 
 ## 주요 기능
 
@@ -52,7 +52,7 @@ https://github.com/VRCLearn/UnityDecorator.git?path=/Packages/com.vrclearn.unity
 
 ## UnityDecorator 도구 모음
 
-[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
+[HierarchyDecorator](https://github.com/VRCLearn/HierarchyDecorator) · [ProjectDecorator](https://github.com/VRCLearn/ProjectDecorator) · [InspectorDecorator](https://github.com/VRCLearn/InspectorDecorator) · [AnimationDecorator](https://github.com/VRCLearn/AnimationDecorator) · [EditorIcons](https://github.com/VRCLearn/EditorIcons) · [VRCIcons](https://github.com/VRCLearn/VRCIcons)
 
 ## 라이선스
 
